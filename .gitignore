@@ -1,0 +1,8 @@
+preview.html
+__pycache__/
+cards/
+avatar_preview.png
+palette_preview.png
+src/
+rendered.html
+readme_preview*.png
